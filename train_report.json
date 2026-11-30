@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-29T12:04:30.993656+00:00",
+ "ts": "2026-11-30T12:57:18.778766+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26112911,
-  "ts": "2026-11-29T11:27:37.386972+00:00"
+  "seed": 26113012,
+  "ts": "2026-11-30T12:54:06.234563+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,50 +29,50 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26112911
+  "seed": 26113012
  },
  "train": {
   "epochs": 1,
   "batch": 2,
   "lr": 0.0002,
   "maxlen": 160,
-  "steps": 11
+  "steps": 63
  },
  "loss": {
-  "mean_last": 1.6734,
+  "mean_last": 1.7134,
   "first5": [
-   2.5913,
-   1.7652,
-   2.0118,
-   0.9953,
-   1.5496
+   2.1349,
+   2.4804,
+   1.5779,
+   1.693,
+   1.1769
   ],
   "last5": [
-   1.2975,
-   1.3772,
-   1.9048,
-   2.043,
-   1.6485
+   1.663,
+   1.3089,
+   1.9322,
+   0.8977,
+   1.6669
   ],
-  "heldout_base": 2.3617,
-  "heldout_after": 1.9886,
-  "heldout_delta": -0.3731,
+  "heldout_base": 2.151,
+  "heldout_after": 1.6274,
+  "heldout_delta": -0.5236,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 1.14,
+  "probe_sec": 0.16,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.09
+   "ratio_mean": 0.171
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.148
+   "ratio_mean": 0.258
   },
   "aligned": {
    "n": 8,
@@ -82,21 +82,21 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What is the Demoscene, and what is its significance in the context of compute",
-    "exp": "ANSWER: The Demoscene is a computer art subculture that focuses on creating audio-visual demonstrati",
-    "pred_before": " \nA: The Demoscene is a subculture of computer game developers who create games using the Doom engin",
-    "pred_after": "ANSWER: The Demoscene is a subculture of computer users who create and share music, video games, and"
+    "p": "Q: What is the primary function of an operating system (OS) according to the def",
+    "exp": "ANSWER: An operating system is system software that manages computer hardware and software resources",
+    "pred_before": " \nA:\n\nThe primary function of an operating system (OS) is to manage computer resources, including ha",
+    "pred_after": "ANSWER: An operating system (OS) is a set of programs that manage computer hardware and software res"
    },
    {
-    "p": "Q: What does \u201cpressed in vinyl\u201d mean, and how are vinyl records manufactured fro",
-    "exp": "ANSWER: \u201cPressed in vinyl\u201d refers to the process of creating a physical vinyl record by molding a th",
-    "pred_before": " \nA: Pressed in vinyl means that the record is made by pressing the vinyl surface against a press. T",
-    "pred_after": "ANSWER: \u201cPressed in vinyl\u201d refers to the process of pressing an audio signal into a thin layer of vi"
+    "p": "Q: What is a shared research lab for AI agents, such as rStation, and what purpo",
+    "exp": "ANSWER: A shared research lab for AI agents, like rStation, is a collaborative environment where mul",
+    "pred_before": " \nA: A shared research lab for AI agents, such as rStation, serves to facilitate the development of ",
+    "pred_after": "ANSWER: A shared research lab for AI agents like rStation serves as a platform where researchers can"
    }
   ]
  },
- "runtime_sec": 2213.6,
- "cut_by_budget": true,
+ "runtime_sec": 192.5,
+ "cut_by_budget": false,
  "threads": 4,
  "machine": "x86_64"
 }

@@ -1,0 +1,102 @@
+{
+ "ts": "2026-11-30T12:57:18.778766+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26113012,
+  "ts": "2026-11-30T12:54:06.234563+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26113012
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.7134,
+  "first5": [
+   2.1349,
+   2.4804,
+   1.5779,
+   1.693,
+   1.1769
+  ],
+  "last5": [
+   1.663,
+   1.3089,
+   1.9322,
+   0.8977,
+   1.6669
+  ],
+  "heldout_base": 2.151,
+  "heldout_after": 1.6274,
+  "heldout_delta": -0.5236,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.16,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.171
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.258
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What is the primary function of an operating system (OS) according to the def",
+    "exp": "ANSWER: An operating system is system software that manages computer hardware and software resources",
+    "pred_before": " \nA:\n\nThe primary function of an operating system (OS) is to manage computer resources, including ha",
+    "pred_after": "ANSWER: An operating system (OS) is a set of programs that manage computer hardware and software res"
+   },
+   {
+    "p": "Q: What is a shared research lab for AI agents, such as rStation, and what purpo",
+    "exp": "ANSWER: A shared research lab for AI agents, like rStation, is a collaborative environment where mul",
+    "pred_before": " \nA: A shared research lab for AI agents, such as rStation, serves to facilitate the development of ",
+    "pred_after": "ANSWER: A shared research lab for AI agents like rStation serves as a platform where researchers can"
+   }
+  ]
+ },
+ "runtime_sec": 192.5,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
