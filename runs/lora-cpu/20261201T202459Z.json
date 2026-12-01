@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-01T20:24:56.011520+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26120120,
+  "ts": "2026-12-01T20:22:39.729373+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26120120
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.7587,
+  "first5": [
+   1.8586,
+   1.6498,
+   1.6665,
+   1.4846,
+   2.135
+  ],
+  "last5": [
+   1.6157,
+   1.3445,
+   2.1724,
+   1.695,
+   1.627
+  ],
+  "heldout_base": 2.1751,
+  "heldout_after": 1.685,
+  "heldout_delta": -0.4901,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.14,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.062
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.095
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What changes were made to LittleJS to enable it to support both 2D and 3D gra",
+    "exp": "ANSWER: LittleJS originally started as a lightweight 2D game engine focused on simplicity and perfor",
+    "pred_before": " A: The engines uses a new framework called WebGL that allows for 3D graphics. This means that devel",
+    "pred_after": "ANSWER: The change was made by adding a new feature called \"glsl\" (OpenGL Shading Language), which"
+   },
+   {
+    "p": "Q: What is type\u2011safe HTML templating in Zig, and how does it improve web develop",
+    "exp": "ANSWER: Type\u2011safe HTML templating in Zig is a compile\u2011time approach that generates HTML markup using",
+    "pred_before": " \nA: Type-safe HTML templating in Zig is a feature that allows developers to use the same syntax for",
+    "pred_after": "ANSWER: Type\u2011safe HTML templating is a technique that allows developers to write code that can work "
+   }
+  ]
+ },
+ "runtime_sec": 136.3,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}

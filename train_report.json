@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T12:57:18.778766+00:00",
+ "ts": "2026-12-01T20:24:56.011520+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26113012,
-  "ts": "2026-11-30T12:54:06.234563+00:00"
+  "seed": 26120120,
+  "ts": "2026-12-01T20:22:39.729373+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,7 +29,7 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26113012
+  "seed": 26120120
  },
  "train": {
   "epochs": 1,
@@ -39,40 +39,40 @@
   "steps": 63
  },
  "loss": {
-  "mean_last": 1.7134,
+  "mean_last": 1.7587,
   "first5": [
-   2.1349,
-   2.4804,
-   1.5779,
-   1.693,
-   1.1769
+   1.8586,
+   1.6498,
+   1.6665,
+   1.4846,
+   2.135
   ],
   "last5": [
-   1.663,
-   1.3089,
-   1.9322,
-   0.8977,
-   1.6669
+   1.6157,
+   1.3445,
+   2.1724,
+   1.695,
+   1.627
   ],
-  "heldout_base": 2.151,
-  "heldout_after": 1.6274,
-  "heldout_delta": -0.5236,
+  "heldout_base": 2.1751,
+  "heldout_after": 1.685,
+  "heldout_delta": -0.4901,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 0.16,
+  "probe_sec": 0.14,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.171
+   "ratio_mean": 0.062
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.258
+   "ratio_mean": 0.095
   },
   "aligned": {
    "n": 8,
@@ -82,20 +82,20 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What is the primary function of an operating system (OS) according to the def",
-    "exp": "ANSWER: An operating system is system software that manages computer hardware and software resources",
-    "pred_before": " \nA:\n\nThe primary function of an operating system (OS) is to manage computer resources, including ha",
-    "pred_after": "ANSWER: An operating system (OS) is a set of programs that manage computer hardware and software res"
+    "p": "Q: What changes were made to LittleJS to enable it to support both 2D and 3D gra",
+    "exp": "ANSWER: LittleJS originally started as a lightweight 2D game engine focused on simplicity and perfor",
+    "pred_before": " A: The engines uses a new framework called WebGL that allows for 3D graphics. This means that devel",
+    "pred_after": "ANSWER: The change was made by adding a new feature called \"glsl\" (OpenGL Shading Language), which"
    },
    {
-    "p": "Q: What is a shared research lab for AI agents, such as rStation, and what purpo",
-    "exp": "ANSWER: A shared research lab for AI agents, like rStation, is a collaborative environment where mul",
-    "pred_before": " \nA: A shared research lab for AI agents, such as rStation, serves to facilitate the development of ",
-    "pred_after": "ANSWER: A shared research lab for AI agents like rStation serves as a platform where researchers can"
+    "p": "Q: What is type\u2011safe HTML templating in Zig, and how does it improve web develop",
+    "exp": "ANSWER: Type\u2011safe HTML templating in Zig is a compile\u2011time approach that generates HTML markup using",
+    "pred_before": " \nA: Type-safe HTML templating in Zig is a feature that allows developers to use the same syntax for",
+    "pred_after": "ANSWER: Type\u2011safe HTML templating is a technique that allows developers to write code that can work "
    }
   ]
  },
- "runtime_sec": 192.5,
+ "runtime_sec": 136.3,
  "cut_by_budget": false,
  "threads": 4,
  "machine": "x86_64"
