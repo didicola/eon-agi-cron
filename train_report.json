@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T01:36:57.648702+00:00",
+ "ts": "2026-12-04T04:33:29.430571+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26120301,
-  "ts": "2026-12-03T01:33:48.668727+00:00"
+  "seed": 26120403,
+  "ts": "2026-12-04T03:53:03.786914+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,50 +29,50 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26120301
+  "seed": 26120403
  },
  "train": {
   "epochs": 1,
   "batch": 2,
   "lr": 0.0002,
   "maxlen": 160,
-  "steps": 63
+  "steps": 10
  },
  "loss": {
-  "mean_last": 1.7009,
+  "mean_last": 2.0786,
   "first5": [
-   1.0951,
-   2.7146,
-   1.7452,
-   1.9912,
-   1.5788
+   2.3848,
+   1.9531,
+   1.7424,
+   2.1005,
+   2.0929
   ],
   "last5": [
-   1.8768,
-   1.2998,
-   2.0371,
-   1.6691,
-   0.7756
+   2.4512,
+   2.2194,
+   2.1867,
+   1.6934,
+   1.9613
   ],
-  "heldout_base": 2.1181,
-  "heldout_after": 1.581,
-  "heldout_delta": -0.5371,
+  "heldout_base": 2.3828,
+  "heldout_after": 2.0098,
+  "heldout_delta": -0.373,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 0.21,
+  "probe_sec": 1.16,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.136
+   "ratio_mean": 0.121
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.198
+   "ratio_mean": 0.211
   },
   "aligned": {
    "n": 8,
@@ -82,21 +82,21 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What is a TUI, and how does it differ from a GUI in the context of the mentio",
-    "exp": "ANSWER: A TUI (Text-Based User Interface) is a type of interface that uses text characters to intera",
-    "pred_before": " A: A TUI is an acronym for Terminal User Interface. It refers to a graphical user interface that al",
-    "pred_after": "ANSWER: A TUI (Terminal-Interactive) is a type of user interface that allows users to interact with "
+    "p": "Q: What is a virtual GPU cloud, and how can it be built from idle computers like",
+    "exp": "ANSWER: A virtual GPU cloud is a network of virtualized graphics processing units (GPUs) that can be",
+    "pred_before": " \nA: A virtual GPU cloud is a type of cloud computing that uses virtual machines to run applications",
+    "pred_after": "ANSWER: A virtual GPU cloud (VGC) is a type of cloud computing solution that allows users to run mul"
    },
    {
-    "p": "What are some tasks that artificial intelligence systems are designed to perform",
-    "exp": "ANSWER: Artificial intelligence systems are designed to perform tasks such as learning, reasoning, p",
-    "pred_before": " Artificial intelligence systems are designed to perform a wide range of tasks that are often associ",
-    "pred_after": "ANSWER: Artificial intelligence systems are designed to perform tasks such as learning, problem-solv"
+    "p": "Q: What is the main idea behind building your own technologies from scratch, suc",
+    "exp": "ANSWER: The main idea behind building your own technologies from scratch is to gain a deeper underst",
+    "pred_before": " \nA: The main idea behind building your own technologies from scratch, such as a 3D renderer or a bl",
+    "pred_after": "ANSWER: The main idea behind building your own technologies from scratch, like a 3D renderer or a bl"
    }
   ]
  },
- "runtime_sec": 189.0,
- "cut_by_budget": false,
+ "runtime_sec": 2425.6,
+ "cut_by_budget": true,
  "threads": 4,
  "machine": "x86_64"
 }

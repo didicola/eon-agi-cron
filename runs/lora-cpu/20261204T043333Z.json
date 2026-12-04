@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-04T04:33:29.430571+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26120403,
+  "ts": "2026-12-04T03:53:03.786914+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26120403
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 10
+ },
+ "loss": {
+  "mean_last": 2.0786,
+  "first5": [
+   2.3848,
+   1.9531,
+   1.7424,
+   2.1005,
+   2.0929
+  ],
+  "last5": [
+   2.4512,
+   2.2194,
+   2.1867,
+   1.6934,
+   1.9613
+  ],
+  "heldout_base": 2.3828,
+  "heldout_after": 2.0098,
+  "heldout_delta": -0.373,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 1.16,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.121
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.211
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What is a virtual GPU cloud, and how can it be built from idle computers like",
+    "exp": "ANSWER: A virtual GPU cloud is a network of virtualized graphics processing units (GPUs) that can be",
+    "pred_before": " \nA: A virtual GPU cloud is a type of cloud computing that uses virtual machines to run applications",
+    "pred_after": "ANSWER: A virtual GPU cloud (VGC) is a type of cloud computing solution that allows users to run mul"
+   },
+   {
+    "p": "Q: What is the main idea behind building your own technologies from scratch, suc",
+    "exp": "ANSWER: The main idea behind building your own technologies from scratch is to gain a deeper underst",
+    "pred_before": " \nA: The main idea behind building your own technologies from scratch, such as a 3D renderer or a bl",
+    "pred_after": "ANSWER: The main idea behind building your own technologies from scratch, like a 3D renderer or a bl"
+   }
+  ]
+ },
+ "runtime_sec": 2425.6,
+ "cut_by_budget": true,
+ "threads": 4,
+ "machine": "x86_64"
+}
