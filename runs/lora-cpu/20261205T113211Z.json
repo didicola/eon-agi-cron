@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-05T11:32:08.325905+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26120511,
+  "ts": "2026-12-05T11:28:53.582852+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26120511
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.7517,
+  "first5": [
+   1.7078,
+   1.6958,
+   1.653,
+   1.3436,
+   1.9716
+  ],
+  "last5": [
+   1.5172,
+   1.4412,
+   1.6734,
+   1.4156,
+   1.684
+  ],
+  "heldout_base": 2.0311,
+  "heldout_after": 1.4806,
+  "heldout_delta": -0.5505,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.2,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.14
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.258
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What is WebP, and how does it differ from other image file formats?",
+    "exp": "ANSWER: WebP (Web Picture) is an image file format developed by Google, designed to provide better c",
+    "pred_before": " \nA: WebP is a lossless image format that uses the same compression algorithm as JPEG. It is designe",
+    "pred_after": "ANSWER: WebP is a new format for storing images that offers significant compression benefits over ex"
+   },
+   {
+    "p": "Q: What is UEFI, as mentioned in the context of the Libreboot release?",
+    "exp": "ANSWER: UEFI (Unified Extensible Firmware Interface) is a specification for firmware that replaces t",
+    "pred_before": " I'm trying to understand what UEFI stands for. Can you tell me more?\nA: UEFI (Unified Ext",
+    "pred_after": "ANSWER: UEFI stands for Unified Extensible Firmware Interface and is a security feature that allows "
+   }
+  ]
+ },
+ "runtime_sec": 194.7,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
