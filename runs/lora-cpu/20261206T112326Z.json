@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-06T11:23:23.483369+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26120611,
+  "ts": "2026-12-06T11:21:19.182875+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26120611
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.7193,
+  "first5": [
+   2.2648,
+   2.0587,
+   1.5904,
+   1.5498,
+   1.4828
+  ],
+  "last5": [
+   2.0856,
+   1.7667,
+   1.4298,
+   1.3669,
+   2.3439
+  ],
+  "heldout_base": 2.404,
+  "heldout_after": 1.8748,
+  "heldout_delta": -0.5292,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.12,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.149
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.162
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: Who is Felix Rieseberg and what is he known for in the tech industry?",
+    "exp": "ANSWER: Felix Rieseberg is a software engineer and developer, known for creating a Windows 95 deskto",
+    "pred_before": " I found the following answer on Google: In 2013, he was named one of the top 5",
+    "pred_after": "ANSWER: Felix Rieseberg is a German-American entrepreneur, investor, and technology expert who has b"
+   },
+   {
+    "p": "Q: What is Graham's Number, which is being compared to BB(10) in the context of ",
+    "exp": "ANSWER: Graham's Number is a massive number that arises in Ramsey theory, a branch of mathematics th",
+    "pred_before": "  Answer:\nA: Graham's number is a very large number that is used in the study of computational compl",
+    "pred_after": "ANSWER: Graham\u2019s number (Gn) is a very large number that represents the total number of possible com"
+   }
+  ]
+ },
+ "runtime_sec": 124.3,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}

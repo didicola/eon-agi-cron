@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T11:32:08.325905+00:00",
+ "ts": "2026-12-06T11:23:23.483369+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26120511,
-  "ts": "2026-12-05T11:28:53.582852+00:00"
+  "seed": 26120611,
+  "ts": "2026-12-06T11:21:19.182875+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,7 +29,7 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26120511
+  "seed": 26120611
  },
  "train": {
   "epochs": 1,
@@ -39,40 +39,40 @@
   "steps": 63
  },
  "loss": {
-  "mean_last": 1.7517,
+  "mean_last": 1.7193,
   "first5": [
-   1.7078,
-   1.6958,
-   1.653,
-   1.3436,
-   1.9716
+   2.2648,
+   2.0587,
+   1.5904,
+   1.5498,
+   1.4828
   ],
   "last5": [
-   1.5172,
-   1.4412,
-   1.6734,
-   1.4156,
-   1.684
+   2.0856,
+   1.7667,
+   1.4298,
+   1.3669,
+   2.3439
   ],
-  "heldout_base": 2.0311,
-  "heldout_after": 1.4806,
-  "heldout_delta": -0.5505,
+  "heldout_base": 2.404,
+  "heldout_after": 1.8748,
+  "heldout_delta": -0.5292,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 0.2,
+  "probe_sec": 0.12,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.14
+   "ratio_mean": 0.149
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.258
+   "ratio_mean": 0.162
   },
   "aligned": {
    "n": 8,
@@ -82,20 +82,20 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What is WebP, and how does it differ from other image file formats?",
-    "exp": "ANSWER: WebP (Web Picture) is an image file format developed by Google, designed to provide better c",
-    "pred_before": " \nA: WebP is a lossless image format that uses the same compression algorithm as JPEG. It is designe",
-    "pred_after": "ANSWER: WebP is a new format for storing images that offers significant compression benefits over ex"
+    "p": "Q: Who is Felix Rieseberg and what is he known for in the tech industry?",
+    "exp": "ANSWER: Felix Rieseberg is a software engineer and developer, known for creating a Windows 95 deskto",
+    "pred_before": " I found the following answer on Google: In 2013, he was named one of the top 5",
+    "pred_after": "ANSWER: Felix Rieseberg is a German-American entrepreneur, investor, and technology expert who has b"
    },
    {
-    "p": "Q: What is UEFI, as mentioned in the context of the Libreboot release?",
-    "exp": "ANSWER: UEFI (Unified Extensible Firmware Interface) is a specification for firmware that replaces t",
-    "pred_before": " I'm trying to understand what UEFI stands for. Can you tell me more?\nA: UEFI (Unified Ext",
-    "pred_after": "ANSWER: UEFI stands for Unified Extensible Firmware Interface and is a security feature that allows "
+    "p": "Q: What is Graham's Number, which is being compared to BB(10) in the context of ",
+    "exp": "ANSWER: Graham's Number is a massive number that arises in Ramsey theory, a branch of mathematics th",
+    "pred_before": "  Answer:\nA: Graham's number is a very large number that is used in the study of computational compl",
+    "pred_after": "ANSWER: Graham\u2019s number (Gn) is a very large number that represents the total number of possible com"
    }
   ]
  },
- "runtime_sec": 194.7,
+ "runtime_sec": 124.3,
  "cut_by_budget": false,
  "threads": 4,
  "machine": "x86_64"
