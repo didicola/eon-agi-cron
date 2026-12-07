@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-07T13:19:54.983592+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26120712,
+  "ts": "2026-12-07T12:38:07.230282+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26120712
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 11
+ },
+ "loss": {
+  "mean_last": 1.7098,
+  "first5": [
+   1.8459,
+   1.8766,
+   1.5432,
+   2.1485,
+   1.7652
+  ],
+  "last5": [
+   1.3591,
+   1.5955,
+   0.9012,
+   1.3414,
+   2.5464
+  ],
+  "heldout_base": 2.3997,
+  "heldout_after": 2.0738,
+  "heldout_delta": -0.3259,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 1.19,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.132
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.166
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "What are the essential characteristics that define an algorithm, and how do adva",
+    "exp": "ANSWER: An algorithm is defined by three essential characteristics: (1) it is a well\u2011defined set of ",
+    "pred_before": " An algorithm is a set of instructions or rules designed to solve a specific problem. It consists of",
+    "pred_after": "ANSWER: An algorithm is a step-by-step procedure for solving a problem or accomplishing a task. It h"
+   },
+   {
+    "p": "Q: What are travel clocks, and how do they differ from modern digital time-keepi",
+    "exp": "ANSWER: Travel clocks are traditional time-keeping devices designed for portability, often featuring",
+    "pred_before": " A: Travel clocks are a type of electronic device that is used to keep track of the time in differen",
+    "pred_after": "ANSWER: Travel clocks, also known as \"time machines\" or \"travel watches,\" are a type of electronic d"
+   }
+  ]
+ },
+ "runtime_sec": 2507.8,
+ "cut_by_budget": true,
+ "threads": 4,
+ "machine": "x86_64"
+}
