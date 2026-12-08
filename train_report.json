@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T13:19:54.983592+00:00",
+ "ts": "2026-12-08T14:34:49.640134+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26120712,
-  "ts": "2026-12-07T12:38:07.230282+00:00"
+  "seed": 26120813,
+  "ts": "2026-12-08T13:55:44.303208+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,7 +29,7 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26120712
+  "seed": 26120813
  },
  "train": {
   "epochs": 1,
@@ -39,40 +39,40 @@
   "steps": 11
  },
  "loss": {
-  "mean_last": 1.7098,
+  "mean_last": 1.842,
   "first5": [
-   1.8459,
-   1.8766,
-   1.5432,
-   2.1485,
-   1.7652
+   1.3866,
+   1.9187,
+   2.7289,
+   1.5201,
+   1.4817
   ],
   "last5": [
-   1.3591,
-   1.5955,
-   0.9012,
-   1.3414,
-   2.5464
+   1.9544,
+   1.5993,
+   1.6274,
+   1.853,
+   2.2861
   ],
-  "heldout_base": 2.3997,
-  "heldout_after": 2.0738,
-  "heldout_delta": -0.3259,
+  "heldout_base": 1.9859,
+  "heldout_after": 1.5578,
+  "heldout_delta": -0.4281,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 1.19,
+  "probe_sec": 1.7,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.132
+   "ratio_mean": 0.149
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.166
+   "ratio_mean": 0.249
   },
   "aligned": {
    "n": 8,
@@ -82,20 +82,20 @@
   "skipped": null,
   "examples": [
    {
-    "p": "What are the essential characteristics that define an algorithm, and how do adva",
-    "exp": "ANSWER: An algorithm is defined by three essential characteristics: (1) it is a well\u2011defined set of ",
-    "pred_before": " An algorithm is a set of instructions or rules designed to solve a specific problem. It consists of",
-    "pred_after": "ANSWER: An algorithm is a step-by-step procedure for solving a problem or accomplishing a task. It h"
+    "p": "Q: What does the term \u201cspace exploration\u201d refer to?",
+    "exp": "ANSWER: Space exploration is the physical investigation of outer space carried out both by uncrewed ",
+    "pred_before": " Choose the most suitable option to answer the above question. Options: - travel in space - go on va",
+    "pred_after": "ANSWER: The term \"space exploration\" refers to the activities of humans and other beings who have ve"
    },
    {
-    "p": "Q: What are travel clocks, and how do they differ from modern digital time-keepi",
-    "exp": "ANSWER: Travel clocks are traditional time-keeping devices designed for portability, often featuring",
-    "pred_before": " A: Travel clocks are a type of electronic device that is used to keep track of the time in differen",
-    "pred_after": "ANSWER: Travel clocks, also known as \"time machines\" or \"travel watches,\" are a type of electronic d"
+    "p": "Q: What is Chapter 11 bankruptcy, and how might it impact a technology company l",
+    "exp": "ANSWER: Chapter 11 bankruptcy is a legal process in the United States that allows a company to restr",
+    "pred_before": " \nA: Chapter 11 bankruptcy is the process by which a business can be restructured to avoid liquidati",
+    "pred_after": "ANSWER: Chapter 11 bankruptcy is a legal process that allows a business to reorganize its operations"
    }
   ]
  },
- "runtime_sec": 2507.8,
+ "runtime_sec": 2345.3,
  "cut_by_budget": true,
  "threads": 4,
  "machine": "x86_64"
