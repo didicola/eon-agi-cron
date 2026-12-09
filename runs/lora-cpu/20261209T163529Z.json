@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-09T16:35:25.991111+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26120915,
+  "ts": "2026-12-09T15:54:47.029550+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26120915
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 11
+ },
+ "loss": {
+  "mean_last": 1.686,
+  "first5": [
+   1.8009,
+   1.597,
+   1.7543,
+   1.5507,
+   1.4615
+  ],
+  "last5": [
+   2.1898,
+   2.2624,
+   1.4423,
+   1.2958,
+   1.4087
+  ],
+  "heldout_base": 2.1529,
+  "heldout_after": 1.8278,
+  "heldout_delta": -0.3251,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 1.35,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.073
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.137
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What defining characteristics must a set of instructions have to be considere",
+    "exp": "ANSWER: A set of instructions is considered an algorithm if it is **well\u2011defined**, provides a **sol",
+    "pred_before": " An algorithm is defined as a finite sequence of well-defined steps that can be carried out repeated",
+    "pred_after": "ANSWER: A set of instructions is considered an algorithm if it contains a clear, unambiguous sequenc"
+   },
+   {
+    "p": "Q: What changes were made to LittleJS to enable it to support both 2D and 3D gra",
+    "exp": "ANSWER: LittleJS originally started as a lightweight 2D game engine focused on simplicity and perfor",
+    "pred_before": " A: The engines uses a new framework called WebGL that allows for 3D graphics. This means that devel",
+    "pred_after": "ANSWER: The latest version of LittleJS (v1.0) includes a new feature that allows for the creation"
+   }
+  ]
+ },
+ "runtime_sec": 2439.0,
+ "cut_by_budget": true,
+ "threads": 4,
+ "machine": "x86_64"
+}

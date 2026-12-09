@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T14:34:49.640134+00:00",
+ "ts": "2026-12-09T16:35:25.991111+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26120813,
-  "ts": "2026-12-08T13:55:44.303208+00:00"
+  "seed": 26120915,
+  "ts": "2026-12-09T15:54:47.029550+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,7 +29,7 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26120813
+  "seed": 26120915
  },
  "train": {
   "epochs": 1,
@@ -39,40 +39,40 @@
   "steps": 11
  },
  "loss": {
-  "mean_last": 1.842,
+  "mean_last": 1.686,
   "first5": [
-   1.3866,
-   1.9187,
-   2.7289,
-   1.5201,
-   1.4817
+   1.8009,
+   1.597,
+   1.7543,
+   1.5507,
+   1.4615
   ],
   "last5": [
-   1.9544,
-   1.5993,
-   1.6274,
-   1.853,
-   2.2861
+   2.1898,
+   2.2624,
+   1.4423,
+   1.2958,
+   1.4087
   ],
-  "heldout_base": 1.9859,
-  "heldout_after": 1.5578,
-  "heldout_delta": -0.4281,
+  "heldout_base": 2.1529,
+  "heldout_after": 1.8278,
+  "heldout_delta": -0.3251,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 1.7,
+  "probe_sec": 1.35,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.149
+   "ratio_mean": 0.073
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.249
+   "ratio_mean": 0.137
   },
   "aligned": {
    "n": 8,
@@ -82,20 +82,20 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What does the term \u201cspace exploration\u201d refer to?",
-    "exp": "ANSWER: Space exploration is the physical investigation of outer space carried out both by uncrewed ",
-    "pred_before": " Choose the most suitable option to answer the above question. Options: - travel in space - go on va",
-    "pred_after": "ANSWER: The term \"space exploration\" refers to the activities of humans and other beings who have ve"
+    "p": "Q: What defining characteristics must a set of instructions have to be considere",
+    "exp": "ANSWER: A set of instructions is considered an algorithm if it is **well\u2011defined**, provides a **sol",
+    "pred_before": " An algorithm is defined as a finite sequence of well-defined steps that can be carried out repeated",
+    "pred_after": "ANSWER: A set of instructions is considered an algorithm if it contains a clear, unambiguous sequenc"
    },
    {
-    "p": "Q: What is Chapter 11 bankruptcy, and how might it impact a technology company l",
-    "exp": "ANSWER: Chapter 11 bankruptcy is a legal process in the United States that allows a company to restr",
-    "pred_before": " \nA: Chapter 11 bankruptcy is the process by which a business can be restructured to avoid liquidati",
-    "pred_after": "ANSWER: Chapter 11 bankruptcy is a legal process that allows a business to reorganize its operations"
+    "p": "Q: What changes were made to LittleJS to enable it to support both 2D and 3D gra",
+    "exp": "ANSWER: LittleJS originally started as a lightweight 2D game engine focused on simplicity and perfor",
+    "pred_before": " A: The engines uses a new framework called WebGL that allows for 3D graphics. This means that devel",
+    "pred_after": "ANSWER: The latest version of LittleJS (v1.0) includes a new feature that allows for the creation"
    }
   ]
  },
- "runtime_sec": 2345.3,
+ "runtime_sec": 2439.0,
  "cut_by_budget": true,
  "threads": 4,
  "machine": "x86_64"
