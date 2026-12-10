@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T16:35:25.991111+00:00",
+ "ts": "2026-12-10T17:44:22.798551+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26120915,
-  "ts": "2026-12-09T15:54:47.029550+00:00"
+  "seed": 26121017,
+  "ts": "2026-12-10T17:41:05.790700+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,50 +29,50 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26120915
+  "seed": 26121017
  },
  "train": {
   "epochs": 1,
   "batch": 2,
   "lr": 0.0002,
   "maxlen": 160,
-  "steps": 11
+  "steps": 63
  },
  "loss": {
-  "mean_last": 1.686,
+  "mean_last": 1.7236,
   "first5": [
-   1.8009,
-   1.597,
-   1.7543,
-   1.5507,
-   1.4615
+   1.9254,
+   1.3271,
+   1.4177,
+   1.3973,
+   2.1103
   ],
   "last5": [
-   2.1898,
-   2.2624,
-   1.4423,
-   1.2958,
-   1.4087
+   1.3191,
+   1.6304,
+   1.696,
+   1.6613,
+   1.7736
   ],
-  "heldout_base": 2.1529,
-  "heldout_after": 1.8278,
-  "heldout_delta": -0.3251,
+  "heldout_base": 2.6246,
+  "heldout_after": 2.1573,
+  "heldout_delta": -0.4673,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 1.35,
+  "probe_sec": 0.35,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.073
+   "ratio_mean": 0.088
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.137
+   "ratio_mean": 0.131
   },
   "aligned": {
    "n": 8,
@@ -82,21 +82,21 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What defining characteristics must a set of instructions have to be considere",
-    "exp": "ANSWER: A set of instructions is considered an algorithm if it is **well\u2011defined**, provides a **sol",
-    "pred_before": " An algorithm is defined as a finite sequence of well-defined steps that can be carried out repeated",
-    "pred_after": "ANSWER: A set of instructions is considered an algorithm if it contains a clear, unambiguous sequenc"
+    "p": "Q: What modern tools or frameworks allow developers to build web applications us",
+    "exp": "ANSWER: Several contemporary libraries and frameworks make it practical to create web apps in C with",
+    "pred_before": " \nA: Modern web development frameworks like Django, Ruby on Rails, and Express.js provide a set of p",
+    "pred_after": "ANSWER: Web development is typically done by writing server-side scripts that handle HTTP requests a"
    },
    {
-    "p": "Q: What changes were made to LittleJS to enable it to support both 2D and 3D gra",
-    "exp": "ANSWER: LittleJS originally started as a lightweight 2D game engine focused on simplicity and perfor",
-    "pred_before": " A: The engines uses a new framework called WebGL that allows for 3D graphics. This means that devel",
-    "pred_after": "ANSWER: The latest version of LittleJS (v1.0) includes a new feature that allows for the creation"
+    "p": "Q: What is OpenAI, and how can it be used to create audiobooks?",
+    "exp": "ANSWER: OpenAI is an artificial intelligence technology that provides access to advanced language mo",
+    "pred_before": " \nA: OpenAI is a research organization that develops artificial intelligence (AI) technologies. They",
+    "pred_after": "ANSWER: OpenAI is an artificial intelligence research organization that focuses on developing and de"
    }
   ]
  },
- "runtime_sec": 2439.0,
- "cut_by_budget": true,
+ "runtime_sec": 197.0,
+ "cut_by_budget": false,
  "threads": 4,
  "machine": "x86_64"
 }

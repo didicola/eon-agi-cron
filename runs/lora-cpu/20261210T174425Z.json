@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-10T17:44:22.798551+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26121017,
+  "ts": "2026-12-10T17:41:05.790700+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26121017
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.7236,
+  "first5": [
+   1.9254,
+   1.3271,
+   1.4177,
+   1.3973,
+   2.1103
+  ],
+  "last5": [
+   1.3191,
+   1.6304,
+   1.696,
+   1.6613,
+   1.7736
+  ],
+  "heldout_base": 2.6246,
+  "heldout_after": 2.1573,
+  "heldout_delta": -0.4673,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.35,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.088
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.131
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What modern tools or frameworks allow developers to build web applications us",
+    "exp": "ANSWER: Several contemporary libraries and frameworks make it practical to create web apps in C with",
+    "pred_before": " \nA: Modern web development frameworks like Django, Ruby on Rails, and Express.js provide a set of p",
+    "pred_after": "ANSWER: Web development is typically done by writing server-side scripts that handle HTTP requests a"
+   },
+   {
+    "p": "Q: What is OpenAI, and how can it be used to create audiobooks?",
+    "exp": "ANSWER: OpenAI is an artificial intelligence technology that provides access to advanced language mo",
+    "pred_before": " \nA: OpenAI is a research organization that develops artificial intelligence (AI) technologies. They",
+    "pred_after": "ANSWER: OpenAI is an artificial intelligence research organization that focuses on developing and de"
+   }
+  ]
+ },
+ "runtime_sec": 197.0,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
