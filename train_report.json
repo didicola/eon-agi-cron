@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T19:02:24.871640+00:00",
+ "ts": "2026-12-12T17:45:24.169826+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26121118,
-  "ts": "2026-12-11T18:59:12.351692+00:00"
+  "seed": 26121217,
+  "ts": "2026-12-12T17:42:12.219395+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,7 +29,7 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26121118
+  "seed": 26121217
  },
  "train": {
   "epochs": 1,
@@ -39,40 +39,40 @@
   "steps": 63
  },
  "loss": {
-  "mean_last": 1.6398,
+  "mean_last": 1.6986,
   "first5": [
-   3.4373,
-   1.8734,
-   1.8049,
-   1.8065,
-   1.506
+   1.7172,
+   1.7759,
+   1.9154,
+   2.291,
+   1.931
   ],
   "last5": [
-   1.3318,
-   0.927,
-   1.4793,
-   1.4274,
-   1.619
+   1.6425,
+   1.4986,
+   1.7552,
+   2.7249,
+   0.9759
   ],
-  "heldout_base": 2.0486,
-  "heldout_after": 1.4007,
-  "heldout_delta": -0.6479,
+  "heldout_base": 2.1175,
+  "heldout_after": 1.5984,
+  "heldout_delta": -0.5191,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 0.21,
+  "probe_sec": 0.17,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.245
+   "ratio_mean": 0.099
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.36
+   "ratio_mean": 0.163
   },
   "aligned": {
    "n": 8,
@@ -82,20 +82,20 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: According to the excerpt, which human\u2011like capabilities does artificial intel",
-    "exp": "ANSWER: Artificial intelligence enables computational systems to perform tasks typically associated ",
-    "pred_before": "  Answer the following question:   If a person has an AI system that can do something, will they be ",
-    "pred_after": "ANSWER: Artificial intelligence aims to mimic human-like abilities such as learning, reasoning, prob"
+    "p": "Q: What modern tools or frameworks allow developers to build web applications us",
+    "exp": "ANSWER: Several contemporary libraries and frameworks make it practical to create web apps in C with",
+    "pred_before": " \nA: Modern web development frameworks like Django, Ruby on Rails, and Express.js provide a set of p",
+    "pred_after": "ANSWER: Modern web development tools like Node.js (a JavaScript runtime) and Django (an open-source "
    },
    {
-    "p": "Q: What potential advantage do quantum computers have over classical computers i",
-    "exp": "ANSWER: Quantum computers have the potential to complete some calculations exponentially faster than",
-    "pred_before": " A: Quantum computers can perform calculations much faster than classical computers. The reason is t",
-    "pred_after": "ANSWER: Quantum computers can perform calculations at a much faster rate than classical computers, a"
+    "p": "Q: What are travel clocks, and how do they differ from modern digital time-keepi",
+    "exp": "ANSWER: Travel clocks are traditional time-keeping devices designed for portability, often featuring",
+    "pred_before": " A: Travel clocks are a type of electronic device that is used to keep track of the time in differen",
+    "pred_after": "ANSWER: Travel clocks are analog electronic devices that display the current date and time in a trad"
    }
   ]
  },
- "runtime_sec": 192.5,
+ "runtime_sec": 192.0,
  "cut_by_budget": false,
  "threads": 4,
  "machine": "x86_64"

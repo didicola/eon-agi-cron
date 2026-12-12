@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-12T17:45:24.169826+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26121217,
+  "ts": "2026-12-12T17:42:12.219395+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26121217
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.6986,
+  "first5": [
+   1.7172,
+   1.7759,
+   1.9154,
+   2.291,
+   1.931
+  ],
+  "last5": [
+   1.6425,
+   1.4986,
+   1.7552,
+   2.7249,
+   0.9759
+  ],
+  "heldout_base": 2.1175,
+  "heldout_after": 1.5984,
+  "heldout_delta": -0.5191,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.17,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.099
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.163
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What modern tools or frameworks allow developers to build web applications us",
+    "exp": "ANSWER: Several contemporary libraries and frameworks make it practical to create web apps in C with",
+    "pred_before": " \nA: Modern web development frameworks like Django, Ruby on Rails, and Express.js provide a set of p",
+    "pred_after": "ANSWER: Modern web development tools like Node.js (a JavaScript runtime) and Django (an open-source "
+   },
+   {
+    "p": "Q: What are travel clocks, and how do they differ from modern digital time-keepi",
+    "exp": "ANSWER: Travel clocks are traditional time-keeping devices designed for portability, often featuring",
+    "pred_before": " A: Travel clocks are a type of electronic device that is used to keep track of the time in differen",
+    "pred_after": "ANSWER: Travel clocks are analog electronic devices that display the current date and time in a trad"
+   }
+  ]
+ },
+ "runtime_sec": 192.0,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
