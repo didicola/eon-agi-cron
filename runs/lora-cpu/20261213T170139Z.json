@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-13T17:01:35.821136+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26121316,
+  "ts": "2026-12-13T16:59:27.894495+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26121316
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.77,
+  "first5": [
+   2.2531,
+   2.5493,
+   2.6404,
+   2.0293,
+   2.2091
+  ],
+  "last5": [
+   1.6767,
+   1.6844,
+   2.7975,
+   2.2442,
+   1.2737
+  ],
+  "heldout_base": 2.0194,
+  "heldout_after": 1.5041,
+  "heldout_delta": -0.5153,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.12,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.23
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.284
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What is dictation software, and how does it benefit users?",
+    "exp": "ANSWER: Dictation software is a type of technology that allows users to convert spoken words into wr",
+    "pred_before": " \nA: Dictation software allows you to take notes while speaking. It can be used for a variety of pur",
+    "pred_after": "ANSWER: Dictation software is a type of speech recognition technology that converts spoken words int"
+   },
+   {
+    "p": "Q: What were the major innovations introduced by the original FORTRAN language i",
+    "exp": "ANSWER: The original FORTRAN (FORmula TRANslation) introduced several key innovations that transform",
+    "pred_before": " \nA: The main innovation was the introduction of the \"FORTRAN\" prefix, which is now used to refer to",
+    "pred_after": "ANSWER: The main innovations of FORTRAN include its syntax, data types, and control structures, whic"
+   }
+  ]
+ },
+ "runtime_sec": 127.9,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
