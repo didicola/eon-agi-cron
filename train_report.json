@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T17:01:35.821136+00:00",
+ "ts": "2026-12-14T19:06:13.126857+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26121316,
-  "ts": "2026-12-13T16:59:27.894495+00:00"
+  "seed": 26121418,
+  "ts": "2026-12-14T18:27:54.012499+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,50 +29,50 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26121316
+  "seed": 26121418
  },
  "train": {
   "epochs": 1,
   "batch": 2,
   "lr": 0.0002,
   "maxlen": 160,
-  "steps": 63
+  "steps": 9
  },
  "loss": {
-  "mean_last": 1.77,
+  "mean_last": 1.6605,
   "first5": [
-   2.2531,
-   2.5493,
-   2.6404,
-   2.0293,
-   2.2091
+   1.4332,
+   1.646,
+   1.6777,
+   1.138,
+   2.0827
   ],
   "last5": [
-   1.6767,
-   1.6844,
-   2.7975,
-   2.2442,
-   1.2737
+   2.0827,
+   2.4127,
+   1.262,
+   1.8396,
+   1.4521
   ],
-  "heldout_base": 2.0194,
-  "heldout_after": 1.5041,
-  "heldout_delta": -0.5153,
+  "heldout_base": 2.2749,
+  "heldout_after": 1.9445,
+  "heldout_delta": -0.3304,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 0.12,
+  "probe_sec": 1.42,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.23
+   "ratio_mean": 0.152
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.284
+   "ratio_mean": 0.17
   },
   "aligned": {
    "n": 8,
@@ -82,21 +82,21 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What is dictation software, and how does it benefit users?",
-    "exp": "ANSWER: Dictation software is a type of technology that allows users to convert spoken words into wr",
-    "pred_before": " \nA: Dictation software allows you to take notes while speaking. It can be used for a variety of pur",
-    "pred_after": "ANSWER: Dictation software is a type of speech recognition technology that converts spoken words int"
+    "p": "Q: What is dithering in the context of computer graphics and web development?",
+    "exp": "ANSWER: Dithering is a technique used in computer graphics to create the illusion of color depth or ",
+    "pred_before": " \nA: Dithering is a technique used to create an image with a high resolution, but low color depth.",
+    "pred_after": "ANSWER: Dithering refers to the process of reducing the number of colors used for rendering images o"
    },
    {
-    "p": "Q: What were the major innovations introduced by the original FORTRAN language i",
-    "exp": "ANSWER: The original FORTRAN (FORmula TRANslation) introduced several key innovations that transform",
-    "pred_before": " \nA: The main innovation was the introduction of the \"FORTRAN\" prefix, which is now used to refer to",
-    "pred_after": "ANSWER: The main innovations of FORTRAN include its syntax, data types, and control structures, whic"
+    "p": "Q: What is Parametric CAD, and how is it used in design and engineering?",
+    "exp": "ANSWER: Parametric CAD (Computer-Aided Design) is a type of CAD that uses parameters, such as dimens",
+    "pred_before": " \nA: Parametric CAD is a type of computer-aided design (CAD) that allows users to create complex",
+    "pred_after": "ANSWER: Parametric CAD (Computer-Aided Design) is a type of CAD that allows users to create designs "
    }
   ]
  },
- "runtime_sec": 127.9,
- "cut_by_budget": false,
+ "runtime_sec": 2299.1,
+ "cut_by_budget": true,
  "threads": 4,
  "machine": "x86_64"
 }
