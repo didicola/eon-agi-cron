@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-15T22:38:10.287089+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26121522,
+  "ts": "2026-12-15T22:36:08.110941+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26121522
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.6957,
+  "first5": [
+   2.2803,
+   2.7055,
+   1.8199,
+   1.1778,
+   1.6923
+  ],
+  "last5": [
+   2.1112,
+   1.2032,
+   0.8963,
+   1.2953,
+   1.4763
+  ],
+  "heldout_base": 2.123,
+  "heldout_after": 1.5775,
+  "heldout_delta": -0.5455,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.15,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.145
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.173
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: Which language features make Python especially focused on code readability an",
+    "exp": "ANSWER: Python\u2019s design prioritizes readability through several key features: it uses **significant ",
+    "pred_before": " I'm not sure if this is a good question to ask, but it's something that I've been wondering about f",
+    "pred_after": "ANSWER: Python is known for its emphasis on clear, readable code. This can be seen in the use of ind"
+   },
+   {
+    "p": "Q: What is the primary purpose of a DevOps plugin like Neckbeard in a technical ",
+    "exp": "ANSWER: The primary purpose of a DevOps plugin like Neckbeard is to enhance the functionality of an ",
+    "pred_before": " \nA: The primary purpose of a DevOps plugin like Neckbeard in a technical environment is to provide ",
+    "pred_after": "ANSWER: A DevOps plugin like Neckbeard primarily serves to streamline and automate the deployment, t"
+   }
+  ]
+ },
+ "runtime_sec": 122.2,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}

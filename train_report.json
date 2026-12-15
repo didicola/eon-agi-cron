@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T19:06:13.126857+00:00",
+ "ts": "2026-12-15T22:38:10.287089+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26121418,
-  "ts": "2026-12-14T18:27:54.012499+00:00"
+  "seed": 26121522,
+  "ts": "2026-12-15T22:36:08.110941+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,50 +29,50 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26121418
+  "seed": 26121522
  },
  "train": {
   "epochs": 1,
   "batch": 2,
   "lr": 0.0002,
   "maxlen": 160,
-  "steps": 9
+  "steps": 63
  },
  "loss": {
-  "mean_last": 1.6605,
+  "mean_last": 1.6957,
   "first5": [
-   1.4332,
-   1.646,
-   1.6777,
-   1.138,
-   2.0827
+   2.2803,
+   2.7055,
+   1.8199,
+   1.1778,
+   1.6923
   ],
   "last5": [
-   2.0827,
-   2.4127,
-   1.262,
-   1.8396,
-   1.4521
+   2.1112,
+   1.2032,
+   0.8963,
+   1.2953,
+   1.4763
   ],
-  "heldout_base": 2.2749,
-  "heldout_after": 1.9445,
-  "heldout_delta": -0.3304,
+  "heldout_base": 2.123,
+  "heldout_after": 1.5775,
+  "heldout_delta": -0.5455,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 1.42,
+  "probe_sec": 0.15,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.152
+   "ratio_mean": 0.145
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.17
+   "ratio_mean": 0.173
   },
   "aligned": {
    "n": 8,
@@ -82,21 +82,21 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What is dithering in the context of computer graphics and web development?",
-    "exp": "ANSWER: Dithering is a technique used in computer graphics to create the illusion of color depth or ",
-    "pred_before": " \nA: Dithering is a technique used to create an image with a high resolution, but low color depth.",
-    "pred_after": "ANSWER: Dithering refers to the process of reducing the number of colors used for rendering images o"
+    "p": "Q: Which language features make Python especially focused on code readability an",
+    "exp": "ANSWER: Python\u2019s design prioritizes readability through several key features: it uses **significant ",
+    "pred_before": " I'm not sure if this is a good question to ask, but it's something that I've been wondering about f",
+    "pred_after": "ANSWER: Python is known for its emphasis on clear, readable code. This can be seen in the use of ind"
    },
    {
-    "p": "Q: What is Parametric CAD, and how is it used in design and engineering?",
-    "exp": "ANSWER: Parametric CAD (Computer-Aided Design) is a type of CAD that uses parameters, such as dimens",
-    "pred_before": " \nA: Parametric CAD is a type of computer-aided design (CAD) that allows users to create complex",
-    "pred_after": "ANSWER: Parametric CAD (Computer-Aided Design) is a type of CAD that allows users to create designs "
+    "p": "Q: What is the primary purpose of a DevOps plugin like Neckbeard in a technical ",
+    "exp": "ANSWER: The primary purpose of a DevOps plugin like Neckbeard is to enhance the functionality of an ",
+    "pred_before": " \nA: The primary purpose of a DevOps plugin like Neckbeard in a technical environment is to provide ",
+    "pred_after": "ANSWER: A DevOps plugin like Neckbeard primarily serves to streamline and automate the deployment, t"
    }
   ]
  },
- "runtime_sec": 2299.1,
- "cut_by_budget": true,
+ "runtime_sec": 122.2,
+ "cut_by_budget": false,
  "threads": 4,
  "machine": "x86_64"
 }
