@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-16T13:58:30.970091+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26121613,
+  "ts": "2026-12-16T13:56:38.509832+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26121613
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.6764,
+  "first5": [
+   1.8399,
+   1.4405,
+   1.3051,
+   1.2039,
+   2.1035
+  ],
+  "last5": [
+   1.4389,
+   1.8431,
+   2.203,
+   1.2499,
+   1.0165
+  ],
+  "heldout_base": 2.3409,
+  "heldout_after": 1.7709,
+  "heldout_delta": -0.57,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.17,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.103
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.201
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What does \"Unsiloed\" mean in the context of document review, particularly wit",
+    "exp": "ANSWER: In the context of document review, \"Unsiloed\" refers to a system or approach that breaks dow",
+    "pred_before": " I'm not sure what it means. Can you explain?\nA: Unsilosing refers to a process where documents",
+    "pred_after": "ANSWER: In the context of document review, \"unsiloed\" refers to a method where documents are reviewe"
+   },
+   {
+    "p": "Q: What is the Zod library (e.g., version\u202f4.6.6) used for in JavaScript/TypeScri",
+    "exp": "ANSWER: Zod is a TypeScript\u2011first schema\u2011validation library that lets developers define data shapes ",
+    "pred_before": "\r\n\r\nA: The Zod library is a JavaScript library that provides a way to validate data types using regu",
+    "pred_after": "ANSWER: The Zod library is a type-safe data-structure validator that enforces strict constraints on "
+   }
+  ]
+ },
+ "runtime_sec": 112.5,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
