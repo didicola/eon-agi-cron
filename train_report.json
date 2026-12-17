@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T13:58:30.970091+00:00",
+ "ts": "2026-12-17T09:16:18.784033+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26121613,
-  "ts": "2026-12-16T13:56:38.509832+00:00"
+  "seed": 26121709,
+  "ts": "2026-12-17T09:13:51.958228+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,7 +29,7 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26121613
+  "seed": 26121709
  },
  "train": {
   "epochs": 1,
@@ -39,40 +39,40 @@
   "steps": 63
  },
  "loss": {
-  "mean_last": 1.6764,
+  "mean_last": 1.6875,
   "first5": [
-   1.8399,
-   1.4405,
-   1.3051,
-   1.2039,
-   2.1035
+   2.4156,
+   2.1583,
+   1.4218,
+   1.8288,
+   2.3265
   ],
   "last5": [
-   1.4389,
-   1.8431,
-   2.203,
-   1.2499,
-   1.0165
+   1.6597,
+   2.0607,
+   2.2496,
+   1.8105,
+   1.4377
   ],
-  "heldout_base": 2.3409,
-  "heldout_after": 1.7709,
-  "heldout_delta": -0.57,
+  "heldout_base": 2.078,
+  "heldout_after": 1.6065,
+  "heldout_delta": -0.4715,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 0.17,
+  "probe_sec": 0.15,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.103
+   "ratio_mean": 0.079
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.201
+   "ratio_mean": 0.159
   },
   "aligned": {
    "n": 8,
@@ -82,20 +82,20 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What does \"Unsiloed\" mean in the context of document review, particularly wit",
-    "exp": "ANSWER: In the context of document review, \"Unsiloed\" refers to a system or approach that breaks dow",
-    "pred_before": " I'm not sure what it means. Can you explain?\nA: Unsilosing refers to a process where documents",
-    "pred_after": "ANSWER: In the context of document review, \"unsiloed\" refers to a method where documents are reviewe"
+    "p": "Q: What technological feature enables articulated buses to bend and navigate tig",
+    "exp": "ANSWER: Articulated buses are equipped with a specialized joint or hinge system, typically located b",
+    "pred_before": "   A:\nThe answer is \"steering wheels\" or \"steering mechanism\". Steer wheels are the mechanical parts",
+    "pred_after": "ANSWER: Articulated buses use a series of interconnected, flexible metal tubes that can be bent and "
    },
    {
-    "p": "Q: What is the Zod library (e.g., version\u202f4.6.6) used for in JavaScript/TypeScri",
-    "exp": "ANSWER: Zod is a TypeScript\u2011first schema\u2011validation library that lets developers define data shapes ",
-    "pred_before": "\r\n\r\nA: The Zod library is a JavaScript library that provides a way to validate data types using regu",
-    "pred_after": "ANSWER: The Zod library is a type-safe data-structure validator that enforces strict constraints on "
+    "p": "Q: What does FDA-cleared mean in the context of a medical treatment, such as the",
+    "exp": "ANSWER: FDA-cleared means that the United States Food and Drug Administration (FDA) has reviewed and",
+    "pred_before": "  A. approved by the government  B. not approved by the government  C. expensive  D. dangerous ",
+    "pred_after": "ANSWER: FDA-cleared means that the product has been approved and is available to be sold or used in "
    }
   ]
  },
- "runtime_sec": 112.5,
+ "runtime_sec": 146.8,
  "cut_by_budget": false,
  "threads": 4,
  "machine": "x86_64"

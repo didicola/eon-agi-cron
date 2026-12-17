@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-17T09:16:18.784033+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26121709,
+  "ts": "2026-12-17T09:13:51.958228+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26121709
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.6875,
+  "first5": [
+   2.4156,
+   2.1583,
+   1.4218,
+   1.8288,
+   2.3265
+  ],
+  "last5": [
+   1.6597,
+   2.0607,
+   2.2496,
+   1.8105,
+   1.4377
+  ],
+  "heldout_base": 2.078,
+  "heldout_after": 1.6065,
+  "heldout_delta": -0.4715,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.15,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.079
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.159
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What technological feature enables articulated buses to bend and navigate tig",
+    "exp": "ANSWER: Articulated buses are equipped with a specialized joint or hinge system, typically located b",
+    "pred_before": "   A:\nThe answer is \"steering wheels\" or \"steering mechanism\". Steer wheels are the mechanical parts",
+    "pred_after": "ANSWER: Articulated buses use a series of interconnected, flexible metal tubes that can be bent and "
+   },
+   {
+    "p": "Q: What does FDA-cleared mean in the context of a medical treatment, such as the",
+    "exp": "ANSWER: FDA-cleared means that the United States Food and Drug Administration (FDA) has reviewed and",
+    "pred_before": "  A. approved by the government  B. not approved by the government  C. expensive  D. dangerous ",
+    "pred_after": "ANSWER: FDA-cleared means that the product has been approved and is available to be sold or used in "
+   }
+  ]
+ },
+ "runtime_sec": 146.8,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
