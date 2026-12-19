@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-19T08:55:06.536247+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26121908,
+  "ts": "2026-12-19T08:53:10.357558+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26121908
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.7427,
+  "first5": [
+   2.4608,
+   1.98,
+   3.1502,
+   1.6119,
+   1.8157
+  ],
+  "last5": [
+   1.1499,
+   1.3132,
+   2.009,
+   1.8773,
+   1.2648
+  ],
+  "heldout_base": 2.0679,
+  "heldout_after": 1.588,
+  "heldout_delta": -0.4799,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.17,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.126
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.218
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What is meant by \"overlapping crises\" in the context of technology and global",
+    "exp": "ANSWER: Overlapping crises refer to a situation where multiple, interconnected challenges or disaste",
+    "pred_before": " \nA: Overlapping crises are defined as a situation where two or more overlapping crises occur simult",
+    "pred_after": "ANSWER: Overlapping crises refers to a situation where multiple crises or challenges arise simultane"
+   },
+   {
+    "p": "Q: What is the key difference between a data structure and an abstract data type",
+    "exp": "ANSWER: A data structure is the **physical implementation** of a data type\u2014it specifies how data is ",
+    "pred_before": " \nA: A data structure is a way of organizing data, while an ADT is a set of rules for manipulating",
+    "pred_after": "ANSWER: A data structure is a way of organizing data in a computer program, while an ADT is a set"
+   }
+  ]
+ },
+ "runtime_sec": 116.2,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
