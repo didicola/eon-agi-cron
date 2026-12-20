@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T08:55:06.536247+00:00",
+ "ts": "2026-12-20T09:40:11.280768+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26121908,
-  "ts": "2026-12-19T08:53:10.357558+00:00"
+  "seed": 26122008,
+  "ts": "2026-12-20T08:59:07.201888+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,50 +29,50 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26121908
+  "seed": 26122008
  },
  "train": {
   "epochs": 1,
   "batch": 2,
   "lr": 0.0002,
   "maxlen": 160,
-  "steps": 63
+  "steps": 10
  },
  "loss": {
-  "mean_last": 1.7427,
+  "mean_last": 1.9494,
   "first5": [
-   2.4608,
-   1.98,
-   3.1502,
-   1.6119,
-   1.8157
+   1.7491,
+   2.3975,
+   2.1467,
+   1.6203,
+   2.1202
   ],
   "last5": [
-   1.1499,
-   1.3132,
-   2.009,
-   1.8773,
-   1.2648
+   2.0926,
+   1.9014,
+   1.428,
+   1.99,
+   2.0487
   ],
-  "heldout_base": 2.0679,
-  "heldout_after": 1.588,
-  "heldout_delta": -0.4799,
+  "heldout_base": 2.1188,
+  "heldout_after": 1.6852,
+  "heldout_delta": -0.4336,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 0.17,
+  "probe_sec": 1.37,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.126
+   "ratio_mean": 0.16
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.218
+   "ratio_mean": 0.237
   },
   "aligned": {
    "n": 8,
@@ -82,21 +82,21 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What is meant by \"overlapping crises\" in the context of technology and global",
-    "exp": "ANSWER: Overlapping crises refer to a situation where multiple, interconnected challenges or disaste",
-    "pred_before": " \nA: Overlapping crises are defined as a situation where two or more overlapping crises occur simult",
-    "pred_after": "ANSWER: Overlapping crises refers to a situation where multiple crises or challenges arise simultane"
+    "p": "Q: What is E2E encryption, and how does it enhance the security of online commun",
+    "exp": "ANSWER: E2E (End-to-End) encryption is a method of secure communication where only the sender and in",
+    "pred_before": " \nA: E2E encryption is a type of encryption that encrypts both the plaintext and ciphertext. It ensu",
+    "pred_after": "ANSWER: E2E (End-to-End) encryption is a method that encrypts data at rest and in"
    },
    {
-    "p": "Q: What is the key difference between a data structure and an abstract data type",
-    "exp": "ANSWER: A data structure is the **physical implementation** of a data type\u2014it specifies how data is ",
-    "pred_before": " \nA: A data structure is a way of organizing data, while an ADT is a set of rules for manipulating",
-    "pred_after": "ANSWER: A data structure is a way of organizing data in a computer program, while an ADT is a set"
+    "p": "Q: What abstract concepts does mathematics study, and how does it use logical re",
+    "exp": "ANSWER: Mathematics focuses on abstract concepts such as numbers, geometric shapes, sets, functions,",
+    "pred_before": "  A. numbers;  B. shapes;  C. angles;  D. circles;  E. triangles",
+    "pred_after": "ANSWER: Mathematics studies a wide range of abstract concepts such as numbers, shapes, functions, an"
    }
   ]
  },
- "runtime_sec": 116.2,
- "cut_by_budget": false,
+ "runtime_sec": 2464.1,
+ "cut_by_budget": true,
  "threads": 4,
  "machine": "x86_64"
 }

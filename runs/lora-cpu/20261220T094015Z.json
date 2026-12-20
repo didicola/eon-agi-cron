@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-20T09:40:11.280768+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26122008,
+  "ts": "2026-12-20T08:59:07.201888+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26122008
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 10
+ },
+ "loss": {
+  "mean_last": 1.9494,
+  "first5": [
+   1.7491,
+   2.3975,
+   2.1467,
+   1.6203,
+   2.1202
+  ],
+  "last5": [
+   2.0926,
+   1.9014,
+   1.428,
+   1.99,
+   2.0487
+  ],
+  "heldout_base": 2.1188,
+  "heldout_after": 1.6852,
+  "heldout_delta": -0.4336,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 1.37,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.16
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.237
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What is E2E encryption, and how does it enhance the security of online commun",
+    "exp": "ANSWER: E2E (End-to-End) encryption is a method of secure communication where only the sender and in",
+    "pred_before": " \nA: E2E encryption is a type of encryption that encrypts both the plaintext and ciphertext. It ensu",
+    "pred_after": "ANSWER: E2E (End-to-End) encryption is a method that encrypts data at rest and in"
+   },
+   {
+    "p": "Q: What abstract concepts does mathematics study, and how does it use logical re",
+    "exp": "ANSWER: Mathematics focuses on abstract concepts such as numbers, geometric shapes, sets, functions,",
+    "pred_before": "  A. numbers;  B. shapes;  C. angles;  D. circles;  E. triangles",
+    "pred_after": "ANSWER: Mathematics studies a wide range of abstract concepts such as numbers, shapes, functions, an"
+   }
+  ]
+ },
+ "runtime_sec": 2464.1,
+ "cut_by_budget": true,
+ "threads": 4,
+ "machine": "x86_64"
+}
