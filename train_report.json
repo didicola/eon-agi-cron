@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-20T09:40:11.280768+00:00",
+ "ts": "2026-12-21T10:12:30.124011+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26122008,
-  "ts": "2026-12-20T08:59:07.201888+00:00"
+  "seed": 26122110,
+  "ts": "2026-12-21T10:02:21.019377+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,50 +29,50 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26122008
+  "seed": 26122110
  },
  "train": {
   "epochs": 1,
   "batch": 2,
   "lr": 0.0002,
   "maxlen": 160,
-  "steps": 10
+  "steps": 63
  },
  "loss": {
-  "mean_last": 1.9494,
+  "mean_last": 1.7893,
   "first5": [
-   1.7491,
-   2.3975,
-   2.1467,
-   1.6203,
-   2.1202
+   2.0478,
+   1.6517,
+   2.0733,
+   1.5107,
+   2.4238
   ],
   "last5": [
-   2.0926,
-   1.9014,
-   1.428,
-   1.99,
-   2.0487
+   1.3993,
+   1.3016,
+   1.7845,
+   1.2118,
+   1.1687
   ],
-  "heldout_base": 2.1188,
-  "heldout_after": 1.6852,
-  "heldout_delta": -0.4336,
+  "heldout_base": 2.0095,
+  "heldout_after": 1.3535,
+  "heldout_delta": -0.656,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 1.37,
+  "probe_sec": 0.63,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.16
+   "ratio_mean": 0.131
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.237
+   "ratio_mean": 0.195
   },
   "aligned": {
    "n": 8,
@@ -82,21 +82,21 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What is E2E encryption, and how does it enhance the security of online commun",
-    "exp": "ANSWER: E2E (End-to-End) encryption is a method of secure communication where only the sender and in",
-    "pred_before": " \nA: E2E encryption is a type of encryption that encrypts both the plaintext and ciphertext. It ensu",
-    "pred_after": "ANSWER: E2E (End-to-End) encryption is a method that encrypts data at rest and in"
+    "p": "Q: How can an AI agent be used to detect and automatically remove edited or mani",
+    "exp": "ANSWER: An AI agent designed for content integrity analysis uses machine learning models\u2014often based",
+    "pred_before": " \nA: An AI agent can use natural language processing (NLP) techniques to analyze the video content, ",
+    "pred_after": "ANSWER: An AI agent can use natural language processing (NLP) techniques, such as sentiment analysis"
    },
    {
-    "p": "Q: What abstract concepts does mathematics study, and how does it use logical re",
-    "exp": "ANSWER: Mathematics focuses on abstract concepts such as numbers, geometric shapes, sets, functions,",
-    "pred_before": "  A. numbers;  B. shapes;  C. angles;  D. circles;  E. triangles",
-    "pred_after": "ANSWER: Mathematics studies a wide range of abstract concepts such as numbers, shapes, functions, an"
+    "p": "Q: What is RPKI, and how does it contribute to internet security?",
+    "exp": "ANSWER: RPKI (Resource Public Key Infrastructure) is a security framework that helps prevent route h",
+    "pred_before": " \nA: RPKI stands for Root Public Key Infrastructure. It provides a way for users to obtain public ke",
+    "pred_after": "ANSWER: RPKI stands for Resource Public Key Infrastructure, which is a cryptographic protocol that p"
    }
   ]
  },
- "runtime_sec": 2464.1,
- "cut_by_budget": true,
+ "runtime_sec": 609.1,
+ "cut_by_budget": false,
  "threads": 4,
  "machine": "x86_64"
 }

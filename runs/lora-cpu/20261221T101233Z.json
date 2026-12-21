@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-21T10:12:30.124011+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26122110,
+  "ts": "2026-12-21T10:02:21.019377+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26122110
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.7893,
+  "first5": [
+   2.0478,
+   1.6517,
+   2.0733,
+   1.5107,
+   2.4238
+  ],
+  "last5": [
+   1.3993,
+   1.3016,
+   1.7845,
+   1.2118,
+   1.1687
+  ],
+  "heldout_base": 2.0095,
+  "heldout_after": 1.3535,
+  "heldout_delta": -0.656,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.63,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.131
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.195
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: How can an AI agent be used to detect and automatically remove edited or mani",
+    "exp": "ANSWER: An AI agent designed for content integrity analysis uses machine learning models\u2014often based",
+    "pred_before": " \nA: An AI agent can use natural language processing (NLP) techniques to analyze the video content, ",
+    "pred_after": "ANSWER: An AI agent can use natural language processing (NLP) techniques, such as sentiment analysis"
+   },
+   {
+    "p": "Q: What is RPKI, and how does it contribute to internet security?",
+    "exp": "ANSWER: RPKI (Resource Public Key Infrastructure) is a security framework that helps prevent route h",
+    "pred_before": " \nA: RPKI stands for Root Public Key Infrastructure. It provides a way for users to obtain public ke",
+    "pred_after": "ANSWER: RPKI stands for Resource Public Key Infrastructure, which is a cryptographic protocol that p"
+   }
+  ]
+ },
+ "runtime_sec": 609.1,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
