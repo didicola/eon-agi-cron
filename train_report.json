@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T09:52:26.365748+00:00",
+ "ts": "2026-12-23T09:41:03.663459+00:00",
  "runner": "github-actions-cpu-4core",
  "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
  "trainer_version": "1.5",
@@ -19,8 +19,8 @@
   "sampled": 140,
   "train": 126,
   "heldout": 14,
-  "seed": 26122209,
-  "ts": "2026-12-22T09:49:14.782411+00:00"
+  "seed": 26122309,
+  "ts": "2026-12-23T09:31:17.433524+00:00"
  },
  "slice": {
   "method": "dedupe+bucket-roundrobin-v1.5",
@@ -29,7 +29,7 @@
   "dupes_dropped": 49,
   "buckets": 573,
   "selected": 140,
-  "seed": 26122209
+  "seed": 26122309
  },
  "train": {
   "epochs": 1,
@@ -39,40 +39,40 @@
   "steps": 63
  },
  "loss": {
-  "mean_last": 1.7192,
+  "mean_last": 1.6667,
   "first5": [
-   1.8477,
-   2.6529,
-   2.5266,
-   1.2175,
-   1.9899
+   2.2703,
+   1.9618,
+   1.7104,
+   1.2485,
+   1.6875
   ],
   "last5": [
-   2.3822,
-   1.9717,
-   2.0681,
-   1.6767,
-   0.8423
+   1.5548,
+   1.4634,
+   0.8724,
+   1.5202,
+   1.626
   ],
-  "heldout_base": 2.1438,
-  "heldout_after": 1.6111,
-  "heldout_delta": -0.5327,
+  "heldout_base": 2.2254,
+  "heldout_after": 1.6746,
+  "heldout_delta": -0.5508,
   "heldout_n": 14
  },
  "gen_eval": {
   "k": 8,
   "max_new_tokens": 24,
-  "probe_sec": 0.17,
+  "probe_sec": 0.75,
   "pass_budget_sec": 420.0,
   "before": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.095
+   "ratio_mean": 0.18
   },
   "after": {
    "done": 8,
    "em": 0,
-   "ratio_mean": 0.154
+   "ratio_mean": 0.215
   },
   "aligned": {
    "n": 8,
@@ -82,20 +82,20 @@
   "skipped": null,
   "examples": [
    {
-    "p": "Q: What does it mean for blood cells to have a \"molecular age\" under 20 after be",
-    "exp": "ANSWER: The \"molecular age\" refers to the biological age of the cells at a molecular level, which ca",
-    "pred_before": " \nA: The molecular age of blood cells can be measured by measuring the rate at which they divide. If",
-    "pred_after": "ANSWER: The molecular age of blood cells refers to the time elapsed since they were last exposed to "
+    "p": "Q: What is a cyberattack, and how can it affect physical systems like refrigerat",
+    "exp": "ANSWER: A cyberattack is a malicious attempt to disrupt, disable, or exploit a computer system, netw",
+    "pred_before": " \nA: A cyberattack is an attempt to gain unauthorized access to computer systems or networks. Cybera",
+    "pred_after": "ANSWER: A cyberattack refers to an attempt by hackers to gain unauthorized access to computer networ"
    },
    {
-    "p": "Q: What is a Wayland desktop with a skeuomorphic design, and how does it differ ",
-    "exp": "ANSWER: A Wayland desktop is a graphical session that uses the Wayland protocol instead of the older",
-    "pred_before": " A:\n\nWayland is a way to run applications on the same screen as the display. It's a virtual desktop ",
-    "pred_after": "ANSWER: A Wayland desktop is a virtualized display that runs on top of the Wayland protocol, which i"
+    "p": "Q: What is the topic of Bartosz Ciechanowski's 2022 work, and how might it relat",
+    "exp": "ANSWER: The topic of Bartosz Ciechanowski's 2022 work is \"Sound\", which likely relates to the physic",
+    "pred_before": " Answer in one sentence.\nA: The topic of Bartosz Ciechanowski's 2022 work",
+    "pred_after": "ANSWER: Bartosz Ciechanowski\u2019s 2022 work explores the concept of \u201cquantum"
    }
   ]
  },
- "runtime_sec": 191.6,
+ "runtime_sec": 586.2,
  "cut_by_budget": false,
  "threads": 4,
  "machine": "x86_64"

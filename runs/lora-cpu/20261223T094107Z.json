@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-23T09:41:03.663459+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26122309,
+  "ts": "2026-12-23T09:31:17.433524+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26122309
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.6667,
+  "first5": [
+   2.2703,
+   1.9618,
+   1.7104,
+   1.2485,
+   1.6875
+  ],
+  "last5": [
+   1.5548,
+   1.4634,
+   0.8724,
+   1.5202,
+   1.626
+  ],
+  "heldout_base": 2.2254,
+  "heldout_after": 1.6746,
+  "heldout_delta": -0.5508,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.75,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.18
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.215
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What is a cyberattack, and how can it affect physical systems like refrigerat",
+    "exp": "ANSWER: A cyberattack is a malicious attempt to disrupt, disable, or exploit a computer system, netw",
+    "pred_before": " \nA: A cyberattack is an attempt to gain unauthorized access to computer systems or networks. Cybera",
+    "pred_after": "ANSWER: A cyberattack refers to an attempt by hackers to gain unauthorized access to computer networ"
+   },
+   {
+    "p": "Q: What is the topic of Bartosz Ciechanowski's 2022 work, and how might it relat",
+    "exp": "ANSWER: The topic of Bartosz Ciechanowski's 2022 work is \"Sound\", which likely relates to the physic",
+    "pred_before": " Answer in one sentence.\nA: The topic of Bartosz Ciechanowski's 2022 work",
+    "pred_after": "ANSWER: Bartosz Ciechanowski\u2019s 2022 work explores the concept of \u201cquantum"
+   }
+  ]
+ },
+ "runtime_sec": 586.2,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
