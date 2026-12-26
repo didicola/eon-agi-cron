@@ -1,0 +1,102 @@
+{
+ "ts": "2026-12-26T09:34:34.095084+00:00",
+ "runner": "github-actions-cpu-4core",
+ "mandate": "standing owner order 2026-10-16 (EON ONE): unattended cloud trainer",
+ "trainer_version": "1.5",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "adapter": {
+  "out": "adapter_out",
+  "r": 16,
+  "alpha": 32,
+  "target_modules": 7,
+  "trainable_params": 8798208
+ },
+ "data": {
+  "file": "distill_norm.jsonl",
+  "corpus": 6166,
+  "usable_rows": 6166,
+  "unusable_rows": 0,
+  "sampled": 140,
+  "train": 126,
+  "heldout": 14,
+  "seed": 26122609,
+  "ts": "2026-12-26T09:23:35.234109+00:00"
+ },
+ "slice": {
+  "method": "dedupe+bucket-roundrobin-v1.5",
+  "pool": 6166,
+  "unique": 6117,
+  "dupes_dropped": 49,
+  "buckets": 573,
+  "selected": 140,
+  "seed": 26122609
+ },
+ "train": {
+  "epochs": 1,
+  "batch": 2,
+  "lr": 0.0002,
+  "maxlen": 160,
+  "steps": 63
+ },
+ "loss": {
+  "mean_last": 1.7642,
+  "first5": [
+   1.3176,
+   1.6873,
+   1.6212,
+   2.2304,
+   1.5856
+  ],
+  "last5": [
+   1.784,
+   1.2505,
+   1.1344,
+   1.8029,
+   2.4909
+  ],
+  "heldout_base": 2.3317,
+  "heldout_after": 1.6618,
+  "heldout_delta": -0.6699,
+  "heldout_n": 14
+ },
+ "gen_eval": {
+  "k": 8,
+  "max_new_tokens": 24,
+  "probe_sec": 0.67,
+  "pass_budget_sec": 420.0,
+  "before": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.143
+  },
+  "after": {
+   "done": 8,
+   "em": 0,
+   "ratio_mean": 0.169
+  },
+  "aligned": {
+   "n": 8,
+   "em_before": 0,
+   "em_after": 0
+  },
+  "skipped": null,
+  "examples": [
+   {
+    "p": "Q: What is the main feature of the email app mentioned in the headline, and what",
+    "exp": "ANSWER: The main feature of the email app is that it only accepts emails from a single sender per in",
+    "pred_before": " \nA: The main feature of the email app mentioned in the headline is that it allows users to send ema",
+    "pred_after": "ANSWER: The main feature of the email app is that it allows users to send and receive emails, which "
+   },
+   {
+    "p": "Q: What were the major innovations introduced by the original FORTRAN language i",
+    "exp": "ANSWER: The original FORTRAN (FORmula TRANslation) introduced several key innovations that transform",
+    "pred_before": " \nA: The main innovation was the introduction of the \"FORTRAN\" prefix, which is now used to refer to",
+    "pred_after": "ANSWER: The main innovation was the introduction of sequential statements, which allowed programmers"
+   }
+  ]
+ },
+ "runtime_sec": 658.9,
+ "cut_by_budget": false,
+ "threads": 4,
+ "machine": "x86_64"
+}
